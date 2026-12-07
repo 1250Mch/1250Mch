@@ -5,10 +5,16 @@
 # WELCOME to My First Portfolio!
 
 ## About Me
-I'm interested in learning new things and developing my skills.
+Hello! Welcome to my GitHub portfolio.
+
+I enjoy learning new things and exploring the world of data.
+I am currently developing my skills in SQL and data analysis.
+I believe that continuous learning is the key to growth.
 
 ## My Goal
-My goal is to become a professional data analyst.
+My goal is to become a professional Data Analyst.
+I want to use data to discover meaningful insights and solve real-world problems.
+I am excited to continue learning and growing through new challenges.
 
 ## Skills
 - SQL
