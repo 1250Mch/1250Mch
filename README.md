@@ -6,7 +6,6 @@
 
 ## About Me
 Hello! Welcome to my GitHub portfolio.
-
 I enjoy learning new things and exploring the world of data.
 I am currently developing my skills in SQL and data analysis.
 I believe that continuous learning is the key to growth.
