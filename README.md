@@ -15,12 +15,18 @@ My goal is to become a professional Data Analyst.
 I want to use data to discover meaningful insights and solve real-world problems.
 I am excited to continue learning and growing through new challenges.
 
-## Skills
+## Technical Skills
 - SQL
 - GitHub
-- Accounting
+- Python (Basic)
 <p>   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">   
 
 ## Currently Learing
 - Data Analysis
-- Github Portfolio Development
+- SQL Practice
+- Python Fundamentals
+
+## Background
+- Accounting
+- Problem Solving
+- Continuous Learning
