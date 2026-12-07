@@ -3,7 +3,6 @@
 </p>
 
 # WELCOME to My First Portfolio!
-<p align="left">   <img src="https://github.com/1250Mch.png" width="120" alt="My profile photo"> </p>
 
 ## About Me
 I'm interested in learning new things and developing my skills.
