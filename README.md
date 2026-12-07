@@ -26,6 +26,12 @@ I am excited to continue learning and growing through new challenges.
 - SQL Practice
 - Python Fundamentals
 
+## 📊 My Data Analysis Project
+
+[![Student Score Analysis](https://img.shields.io/badge/View-Student_Score_Analysis-blue?style=for-the-badge&logo=github)](https://github.com/1250Mch/1250Mch/tree/main/Student-Score-Analysis)
+
+*My First Data Analysis Project*
+
 ## Background
 - Accounting
 - Problem Solving
