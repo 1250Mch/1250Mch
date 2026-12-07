@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="My Portfolio Banner">
+</p>
+
 # WELCOME to My First Portfolio!
 <p align="left">   <img src="https://github.com/1250Mch.png" width="120" alt="My profile photo"> </p>
 
