@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 30px;
+      font-family: Arial, sans-serif;
+      background: #f4f7f0;
+      text-align: center;
+    }
+
+    h1 {
+      color: #355c27;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #555;
+    }
+
+    .cube-container {
+      position: relative;
+      width: min(100%, 480px);
+      margin: 30px auto;
+    }
+
+    .cube-container img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .cube-links {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .cube-links a {
+      fill: transparent;
+      stroke: transparent;
+      stroke-width: 5;
+      cursor: pointer;
+      transition: fill 0.2s;
+    }
+
+    .cube-links a:hover {
+      fill: #ffffff55;
+      stroke: #ffffff;
+    }
+
+    footer {
+      color: #777;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>WELCOME TO MY PORTFOLIO!</h1>
+  <p>Future Data Analyst</p>
+  <p>Click a square on the Rubik's Cube!</p>
+
+  <div class="cube-container">
+
+    <img src="rubiks-cube.webp"
+         alt="My Rubik's Cube">
+
+    <svg class="cube-links"
+         viewBox="0 0 1024 1365">
+
+      <a href="about.html">
+        <polygon points="60,580 310,605 338,833 100,757"/>
+      </a>
+
+      <a href="photo.html">
+        <polygon points="310,605 560,628 575,909 338,833"/>
+      </a>
+
+      <a href="experience.html">
+        <polygon points="560,628 810,650 813,985 575,909"/>
+      </a>
+
+      <a href="contact.html">
+        <polygon points="100,757 338,833 357,1030 120,933"/>
+      </a>
+
+      <a href="home.html">
+        <polygon points="338,833 575,909 584,1087 357,1030"/>
+      </a>
+
+      <a href="project.html">
+        <polygon points="575,909 813,985 817,1152 584,1087"/>
+      </a>
+
+      <a href="resume.html">
+        <polygon points="120,933 357,1030 367,1180 140,1110"/>
+      </a>
+
+      <a href="education.html">
+        <polygon points="357,1030 584,1087 593,1250 367,1180"/>
+      </a>
+
+      <a href="skills.html">
+        <polygon points="584,1087 817,1152 820,1320 593,1250"/>
+      </a>
+
+    </svg>
+  </div>
+
+  <footer>
+    © 2026 My Personal Portfolio
+  </footer>
+
+</body>
+</html>
