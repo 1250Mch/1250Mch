@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Skills</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #333333;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    font-size: 36px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    text-align: center;
+    border: 1px solid #e5e7eb;
+    border-radius: 15px;
+    padding: 30px 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.icon {
+    font-size: 45px;
+}
+
+.tag {
+    display: inline-block;
+    background: #eef2ff;
+    color: #3454a4;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.learning {
+    margin-top: 30px;
+    padding: 25px;
+    border: 1px solid #e5e7eb;
+    border-radius: 15px;
+    background: #fafafa;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+.home {
+    text-align: center;
+    margin-top: 40px;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    color: #999;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>My Skills</h1>
+
+    <p class="subtitle">
+        Learning Today, Growing Tomorrow
+    </p>
+
+    <div class="skills-grid">
+
+        <div class="card">
+            <div class="icon">🗄️</div>
+            <h2>SQL</h2>
+            <p>Data Analysis & Queries</p>
+            <span class="tag">Currently Learning</span>
+        </div>
+
+        <div class="card">
+            <div class="icon">🐍</div>
+            <h2>Python</h2>
+            <p>Programming Fundamentals</p>
+            <span class="tag">Basic Knowledge</span>
+        </div>
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h2>GitHub</h2>
+            <p>Portfolio Development</p>
+            <span class="tag">Hands-on Practice</span>
+        </div>
+
+        <div class="card">
+            <div class="icon">🧮</div>
+            <h2>Accounting</h2>
+            <p>Financial Knowledge</p>
+            <span class="tag">Knowledge & Skills</span>
+        </div>
+
+    </div>
+
+    <div class="learning">
+        <h2>🌱 Current Learning</h2>
+
+        <ul>
+            <li>SQL & Data Analysis</li>
+            <li>Python Fundamentals</li>
+            <li>HTML & CSS</li>
+            <li>GitHub Portfolio Development</li>
+        </ul>
+
+        <a href="project.html">
+            Explore My Projects →
+        </a>
+    </div>
+
+    <div class="home">
+        <a href="index.html">← Back to Home</a>
+    </div>
+
+    <footer>
+        © 2026 My Personal Portfolio
+    </footer>
+
+</div>
+
+</body>
+</html>
